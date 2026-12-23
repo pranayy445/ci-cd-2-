@@ -1,4 +1,173 @@
+
 ---
-import Layout from '../layouts/Layout.astro';import site from '../content.json';import{render}from '../render.mjs';const page="index.html";
+import Layout from '../layouts/Layout.astro';
+import site from '../content.json';
+import { render } from '../render.mjs';
+
+const page = "index.html";
 ---
-<Layout title={"Home"} description={"Roof repairs, replacement and planned care. Tell us about the building, the covering and the work you have noticed."} page={page}><Fragment set:html={render(page,site)}/></Layout>
+
+<Layout
+  title={"Home"}
+  description={"Roof repairs, replacement and planned care. Quality roofing solutions for your property."}
+  page={page}
+>
+  <section class="pranay-hero">
+    <div class="hero-content">
+      <span class="eyebrow">WELCOME TO A BETTER ROOFING EXPERIENCE</span>
+
+      <h1>PRANAYNATH<span>.</span></h1>
+
+      <h2>Built on trust. Designed to last.</h2>
+
+      <p>
+        Discover quality, reliability and attention to detail.
+        Your property deserves roofing solutions that stand the test of time.
+      </p>
+
+      <div class="hero-actions">
+        <a href="/contact.html" class="primary-btn">Get in Touch ↗</a>
+        <a href="/services.html" class="secondary-btn">Explore Services</a>
+      </div>
+    </div>
+
+    <div class="hero-decoration">
+      <span>QUALITY</span>
+      <span>RELIABILITY</span>
+      <span>EXCELLENCE</span>
+    </div>
+
+    <div class="hero-number">01 / HOME</div>
+  </section>
+
+  <Fragment set:html={render(page, site)} />
+</Layout>
+
+<style>
+  .pranay-hero {
+    position: relative;
+    overflow: hidden;
+    min-height: 570px;
+    padding: 110px 8%;
+    display: flex;
+    align-items: center;
+    background:
+      radial-gradient(circle at 85% 20%, #354b5b 0%, transparent 35%),
+      linear-gradient(120deg, #101b25, #1d303d);
+    color: #ffffff;
+    font-family: inherit;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+  }
+
+  .eyebrow {
+    color: #d7ad72;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+  }
+
+  .pranay-hero h1 {
+    margin: 25px 0 10px;
+    font-size: clamp(58px, 11vw, 130px);
+    line-height: 0.95;
+    font-weight: 900;
+    letter-spacing: -5px;
+    color: #ffffff;
+  }
+
+  .pranay-hero h1 span {
+    color: #d7ad72;
+  }
+
+  .pranay-hero h2 {
+    margin-top: 25px;
+    font-size: clamp(23px, 4vw, 38px);
+    font-weight: 500;
+  }
+
+  .pranay-hero p {
+    max-width: 580px;
+    margin: 18px 0 30px;
+    color: #c3ced6;
+    font-size: 17px;
+    line-height: 1.8;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .hero-actions a {
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.25s ease;
+  }
+
+  .primary-btn {
+    background: #d7ad72;
+    color: #14212b;
+  }
+
+  .primary-btn:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+  }
+
+  .secondary-btn {
+    border: 1px solid #8797a3;
+    color: #ffffff;
+  }
+
+  .secondary-btn:hover {
+    border-color: #d7ad72;
+    color: #d7ad72;
+  }
+
+  .hero-decoration {
+    position: absolute;
+    right: 7%;
+    bottom: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: #ffffff;
+    opacity: 0.12;
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: 5px;
+  }
+
+  .hero-number {
+    position: absolute;
+    bottom: 25px;
+    left: 8%;
+    color: #aab5bd;
+    font-size: 11px;
+    letter-spacing: 3px;
+  }
+
+  @media (max-width: 600px) {
+    .pranay-hero {
+      min-height: 500px;
+      padding: 85px 7%;
+    }
+
+    .pranay-hero h1 {
+      letter-spacing: -3px;
+    }
+
+    .hero-decoration {
+      right: 5%;
+      font-size: 11px;
+    }
+  }
+</style>
