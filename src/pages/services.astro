@@ -1,0 +1,4 @@
+---
+import Layout from '../layouts/Layout.astro';import site from '../content.json';import{render}from '../render.mjs';const page="services.html";
+---
+<Layout title={"Roofing services"} description={"Roofing services at Cedar Roofing. Roof repairs, Roof replacement, Planned roof care."} page={page}><Fragment set:html={render(page,site)}/></Layout>

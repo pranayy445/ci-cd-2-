@@ -1,0 +1,4 @@
+---
+import Layout from '../layouts/Layout.astro';import site from '../content.json';import{render}from '../render.mjs';const page="404.html";
+---
+<Layout title={"Page not found"} description={"Page not found at Cedar Roofing. Roof repairs, Roof replacement, Planned roof care."} page={page}><Fragment set:html={render(page,site)}/></Layout>

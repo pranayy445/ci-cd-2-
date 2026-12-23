@@ -1,0 +1,4 @@
+---
+import Layout from '../layouts/Layout.astro';import site from '../content.json';import{render}from '../render.mjs';const page="about.html";
+---
+<Layout title={"About Cedar Roofing"} description={"A slipped tile, an ageing covering and a planned roof replacement need different conversations. We begin with the property and the work it needs, then define a scope that is clear enough to compare, discuss and agree."} page={page}><Fragment set:html={render(page,site)}/></Layout>

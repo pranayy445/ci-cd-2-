@@ -1,0 +1,4 @@
+---
+import Layout from '../layouts/Layout.astro';import site from '../content.json';import{render}from '../render.mjs';const page="roof-replacement.html";
+---
+<Layout title={"Roof replacement"} description={"A coordinated approach to covering, details and site access."} page={page}><Fragment set:html={render(page,site)}/></Layout>

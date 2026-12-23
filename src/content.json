@@ -1,0 +1,206 @@
+{
+  "name": "Cedar Roofing",
+  "slug": "cedar-roofing",
+  "category": "construction",
+  "kind": "roofing and roof care",
+  "reference": {
+    "title": "JTC Roofing",
+    "url": "https://www.jtcroofing.co.uk/",
+    "notes": "The homepage separates roof materials from company navigation, introduces services with labeled photographs, and provides distinct project and quotation routes. Cedar borrows the material-first browsing hierarchy, without its accreditation marks or commercial claims."
+  },
+  "direction": "Slate/navy and copper; broad landscape roofing photograph below a solid masthead, a left-aligned service index, straight rules and a full-width material comparison. Heavy condensed headings paired with readable neutral body text. Avoid rounded floating cards.",
+  "hero": {
+    "eyebrow": "Roofing & roof care",
+    "title": "A clearer plan for the roof above you.",
+    "text": "Roof repairs, replacement and planned care. Tell us about the building, the covering and the work you have noticed."
+  },
+  "about": [
+    "A slipped tile, an ageing covering and a planned roof replacement need different conversations. We begin with the property and the work it needs, then define a scope that is clear enough to compare, discuss and agree.",
+    "Materials and junctions matter, but so do access, protection and the way a building is occupied. Our project conversations bring those practical details together before an estimate becomes an agreed programme."
+  ],
+  "process": [
+    {
+      "title": "Describe the property",
+      "text": "Tell us the property type, roof covering and what you have noticed. Existing reports and photographs taken safely from the ground are useful."
+    },
+    {
+      "title": "Agree an assessment",
+      "text": "We discuss access and the assessment needed, including the areas that may not be visible or accessible."
+    },
+    {
+      "title": "Review the proposal",
+      "text": "Check the materials, access equipment, waste removal, exclusions and programme with us before accepting the work."
+    }
+  ],
+  "services": [
+    {
+      "slug": "roof-repairs",
+      "title": "Roof repairs",
+      "summary": "A defined scope for localised damage and roof defects.",
+      "body": [
+        "Tell us where the problem has appeared, what covering is on the roof and whether repairs have been carried out before. Existing photographs and reports can help us understand the enquiry before discussing an assessment. Please take any new photographs from a safe position on the ground.",
+        "We define the repair area, proposed materials and access arrangements before work is agreed. Concealed defects and work outside that area are treated separately, with any additional findings discussed before the scope changes. A local repair is not a guarantee for the whole roof."
+      ],
+      "includes": [
+        "Repair-area description",
+        "Materials and access notes",
+        "Written exclusions and next steps"
+      ],
+      "questions": [
+        "What has changed and when was it first noticed?",
+        "Is the affected area accessible for assessment?",
+        "Are previous roof reports or repair records available?"
+      ]
+    },
+    {
+      "slug": "roof-replacement",
+      "title": "Roof replacement",
+      "summary": "A coordinated approach to covering, details and site access.",
+      "body": [
+        "Replacing a roof involves more than choosing a covering. We discuss the existing construction, the information available about its condition and the details that connect the roof to the rest of the building. The specification gives each of those decisions a place.",
+        "The proposal records covering materials, important junctions, access equipment and waste arrangements. It also explains how discoveries after opening the roof will be reported and agreed. Programme and price are confirmed against that scope, rather than an assumed picture of concealed conditions."
+      ],
+      "includes": [
+        "Covering and junction specification",
+        "Access and waste plan",
+        "Change-control questions"
+      ],
+      "questions": [
+        "Which covering is currently installed?",
+        "Are there planning or property restrictions to discuss?",
+        "What access or occupancy constraints affect the programme?"
+      ]
+    },
+    {
+      "slug": "planned-roof-care",
+      "title": "Planned roof care",
+      "summary": "Documented observations and an agreed maintenance scope.",
+      "body": [
+        "Planned roof care starts with an agreed visit scope. We record visible condition, previous repairs and areas that need further investigation, while making clear which parts of the roof could not be reached or assessed. Existing records help build a more useful picture over time.",
+        "Follow-up notes separate observations from proposed work. We can discuss priorities and an appropriate review arrangement for the property; there is no single inspection interval that suits every building. Roof access and any maintenance work must be planned separately by the people responsible for it."
+      ],
+      "includes": [
+        "Visit-scope checklist",
+        "Condition record structure",
+        "Prioritised follow-up notes"
+      ],
+      "questions": [
+        "What roof records are already available?",
+        "Which areas need particular attention?",
+        "Who will review the findings and approve follow-up work?"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you quote from a photograph?",
+      "a": "A photograph can help us understand an enquiry. An agreed price may still require an assessment, measurements and confirmation of access and concealed-condition exclusions."
+    },
+    {
+      "q": "What happens after I make an enquiry?",
+      "a": "We review the information available and discuss the appropriate next step. A visit, its scope and any associated charge must be agreed before attendance."
+    },
+    {
+      "q": "Should I climb up to take photographs?",
+      "a": "No. Send existing records or photographs taken safely from the ground. We will discuss how any closer assessment can be arranged."
+    }
+  ],
+  "resources": [
+    {
+      "title": "What to include in a roofing enquiry",
+      "text": "Note the property type, covering if known, issue noticed and previous repair history. Include practical access restrictions and any existing reports. Photographs are helpful only when they can be taken safely from the ground."
+    },
+    {
+      "title": "Reading a proposed scope",
+      "text": "Check the work area, materials, access equipment, waste arrangements and exclusions. Ask how additional findings will be reported and agreed, and who will coordinate access to the property."
+    }
+  ],
+  "images": [
+    {
+      "path": "research/template-season-01/assets/4394224.jpg",
+      "alt": "Tiled house roof with chimney and attic windows",
+      "credit": "Mathias Reding",
+      "source": "https://www.pexels.com/photo/detail-of-house-roof-with-chimney-and-attic-windows-4394224/",
+      "license": "https://www.pexels.com/license/",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "path": "research/template-season-01/assets/34019841.jpg",
+      "alt": "Worker wearing a safety harness and carrying tools",
+      "credit": "Chris Shafer",
+      "source": "https://www.pexels.com/photo/construction-worker-standing-on-rooftop-for-chimney-repair-34019841/",
+      "license": "https://www.pexels.com/license/",
+      "width": 1440,
+      "height": 2160
+    },
+    {
+      "path": "research/template-season-01/assets/7245356.jpg",
+      "alt": "Brick and timber house with a snow-dusted tiled roof",
+      "credit": "Olga Lioncat",
+      "source": "https://www.pexels.com/photo/old-brick-residential-cottage-with-chimney-in-town-7245356/",
+      "license": "https://www.pexels.com/license/",
+      "width": 1440,
+      "height": 2157
+    }
+  ],
+  "aboutTitle": "The work beneath the covering",
+  "introTitle": "Repair, replace or plan ahead",
+  "processTitle": "Before roofwork begins",
+  "guideTitle": "Planning a roofing enquiry",
+  "servicesLabel": "Roofing services",
+  "servicesIntro": "Compare repairs, replacement and planned care. Each service starts with the property, the work required and an agreed scope.",
+  "cta": "Tell us about your roof.",
+  "composition": "cover",
+  "serviceLayout": "columns",
+  "email": "hello@cedarroofing.example",
+  "identity": {
+    "composition": "cover",
+    "palette": [
+      "#162f39",
+      "#a83e21",
+      "#e9f0f2",
+      "#fff"
+    ],
+    "serif": false,
+    "header": "border"
+  },
+  "pages": [
+    [
+      "index.html",
+      "Home"
+    ],
+    [
+      "about.html",
+      "About Cedar Roofing"
+    ],
+    [
+      "services.html",
+      "Roofing services"
+    ],
+    [
+      "roof-repairs.html",
+      "Roof repairs"
+    ],
+    [
+      "roof-replacement.html",
+      "Roof replacement"
+    ],
+    [
+      "planned-roof-care.html",
+      "Planned roof care"
+    ],
+    [
+      "guide.html",
+      "Planning a roofing enquiry"
+    ],
+    [
+      "contact.html",
+      "Contact & enquiries"
+    ],
+    [
+      "404.html",
+      "Page not found"
+    ]
+  ]
+}

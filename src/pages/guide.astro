@@ -1,0 +1,4 @@
+---
+import Layout from '../layouts/Layout.astro';import site from '../content.json';import{render}from '../render.mjs';const page="guide.html";
+---
+<Layout title={"Planning a roofing enquiry"} description={"Planning a roofing enquiry at Cedar Roofing. Note the property type, covering if known, issue noticed and previous repair history. Include practical access restrictions and any existing reports. Photographs are helpful only when they can be taken safely from the ground."} page={page}><Fragment set:html={render(page,site)}/></Layout>

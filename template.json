@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "slug": "cedar-roofing",
+  "name": "Cedar Roofing",
+  "version": "1.0.0",
+  "category": "construction",
+  "license": "MIT",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Home",
+      "indexable": true
+    },
+    {
+      "path": "about.html",
+      "title": "About Cedar Roofing",
+      "indexable": true
+    },
+    {
+      "path": "services.html",
+      "title": "Roofing services",
+      "indexable": true
+    },
+    {
+      "path": "roof-repairs.html",
+      "title": "Roof repairs",
+      "indexable": true
+    },
+    {
+      "path": "roof-replacement.html",
+      "title": "Roof replacement",
+      "indexable": true
+    },
+    {
+      "path": "planned-roof-care.html",
+      "title": "Planned roof care",
+      "indexable": true
+    },
+    {
+      "path": "guide.html",
+      "title": "Planning a roofing enquiry",
+      "indexable": true
+    },
+    {
+      "path": "contact.html",
+      "title": "Contact & enquiries",
+      "indexable": true
+    },
+    {
+      "path": "404.html",
+      "title": "Page not found",
+      "indexable": false
+    }
+  ],
+  "features": {
+    "filters": true,
+    "printGuide": true,
+    "emailDraft": true
+  },
+  "downloads": [
+    "html",
+    "astro"
+  ],
+  "contact": {
+    "mode": "mailto-draft",
+    "backendIncluded": false
+  }
+}
